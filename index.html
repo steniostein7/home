@@ -18,20 +18,20 @@
 
     <style>
         :root {
-            --primary: #6B3B6F;
-            --primary-dark: #4d2552;
-            --primary-soft: #f5edf6;
-            --accent: #FF8A65;
-            --accent-dark: #ec6f4d;
-            --bg: #f6f2f7;
+            --primary: #0F766E;
+            --primary-dark: #115E59;
+            --primary-soft: #E7F4F1;
+            --accent: #F59E0B;
+            --accent-dark: #D97706;
+            --bg: #F2F8F7;
             --card: #ffffff;
-            --text: #2f2f35;
-            --muted: #6f6872;
-            --line: #eee7ef;
-            --green: #2e7d32;
-            --blue: #4A90E2;
+            --text: #243331;
+            --muted: #647571;
+            --line: #DCEAE7;
+            --green: #0F766E;
+            --blue: #B45309;
             --radius: 24px;
-            --shadow: 0 22px 60px rgba(65, 38, 68, 0.12);
+            --shadow: 0 22px 60px rgba(11, 78, 74, 0.12);
         }
 
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -41,8 +41,8 @@
         body {
             font-family: 'Poppins', sans-serif;
             background:
-                radial-gradient(circle at top left, rgba(107,59,111,.18), transparent 35%),
-                radial-gradient(circle at top right, rgba(255,138,101,.16), transparent 31%),
+                radial-gradient(circle at top left, rgba(15,118,110,.18), transparent 35%),
+                radial-gradient(circle at top right, rgba(245,158,11,.16), transparent 31%),
                 var(--bg);
             color: var(--text);
             line-height: 1.6;
@@ -55,8 +55,8 @@
             top: 0;
             z-index: 10;
             backdrop-filter: blur(18px);
-            background: rgba(246, 242, 247, .78);
-            border-bottom: 1px solid rgba(107,59,111,.10);
+            background: rgba(242, 248, 247, .84);
+            border-bottom: 1px solid rgba(15,118,110,.10);
         }
 
         .nav {
@@ -87,7 +87,7 @@
             place-items: center;
             color: white;
             background: linear-gradient(135deg, var(--primary), var(--accent));
-            box-shadow: 0 10px 22px rgba(107,59,111,.20);
+            box-shadow: 0 10px 22px rgba(15,118,110,.20);
         }
 
         .nav-links {
@@ -114,7 +114,7 @@
         .nav-cta {
             background: var(--primary) !important;
             color: #fff !important;
-            box-shadow: 0 10px 22px rgba(107,59,111,.20);
+            box-shadow: 0 10px 22px rgba(15,118,110,.20);
         }
 
         .hero {
@@ -129,7 +129,7 @@
 
         .hero-card {
             background: rgba(255,255,255,.82);
-            border: 1px solid rgba(107,59,111,.10);
+            border: 1px solid rgba(15,118,110,.10);
             border-radius: 34px;
             box-shadow: var(--shadow);
             padding: 38px;
@@ -145,7 +145,7 @@
             right: -90px;
             top: -90px;
             border-radius: 50%;
-            background: radial-gradient(circle, rgba(255,138,101,.24), transparent 68%);
+            background: radial-gradient(circle, rgba(245,158,11,.24), transparent 68%);
         }
 
         .kicker {
@@ -203,7 +203,7 @@
         .btn-primary {
             background: linear-gradient(135deg, var(--primary), var(--primary-dark));
             color: white;
-            box-shadow: 0 14px 28px rgba(107,59,111,.24);
+            box-shadow: 0 14px 28px rgba(15,118,110,.24);
         }
 
         .btn-primary:hover,
@@ -212,11 +212,11 @@
         .btn-outline {
             background: white;
             color: var(--primary);
-            border-color: rgba(107,59,111,.18);
+            border-color: rgba(15,118,110,.18);
         }
 
         .creator-panel {
-            background: linear-gradient(135deg, var(--primary), #8a558e 58%, var(--accent));
+            background: linear-gradient(135deg, var(--primary), #14867C 58%, var(--accent));
             border-radius: 34px;
             padding: 28px;
             color: white;
@@ -309,6 +309,71 @@
 
         .creator-social a:hover { background: rgba(255,255,255,.26); transform: translateY(-2px); }
 
+        .spotlight-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            padding: 7px 11px;
+            margin-bottom: 14px;
+            border-radius: 999px;
+            background: rgba(255,255,255,.16);
+            border: 1px solid rgba(255,255,255,.22);
+            color: white;
+            font-size: .74rem;
+            font-weight: 800;
+            position: relative;
+        }
+
+        .quick-tools {
+            display: grid;
+            gap: 10px;
+            margin-top: 20px;
+            position: relative;
+        }
+
+        .quick-tool {
+            display: grid;
+            grid-template-columns: 42px 1fr auto;
+            align-items: center;
+            gap: 11px;
+            padding: 12px;
+            color: white;
+            background: rgba(255,255,255,.13);
+            border: 1px solid rgba(255,255,255,.20);
+            border-radius: 17px;
+            text-decoration: none;
+            transition: .2s ease;
+        }
+
+        .quick-tool:hover {
+            transform: translateX(3px);
+            background: rgba(255,255,255,.22);
+        }
+
+        .quick-tool > i:first-child {
+            width: 42px;
+            height: 42px;
+            display: grid;
+            place-items: center;
+            border-radius: 13px;
+            color: var(--primary-dark);
+            background: white;
+            font-size: 1.05rem;
+        }
+
+        .quick-tool strong {
+            display: block;
+            font-size: .88rem;
+            line-height: 1.2;
+        }
+
+        .quick-tool span {
+            display: block;
+            color: rgba(255,255,255,.78);
+            font-size: .72rem;
+            margin-top: 3px;
+        }
+
         .section {
             max-width: 1180px;
             margin: 0 auto;
@@ -336,17 +401,35 @@
             font-size: .98rem;
         }
 
+        .tools-section {
+            margin-top: 22px;
+            margin-bottom: 34px;
+            padding: 34px;
+            border-radius: 32px;
+            background: rgba(255,255,255,.82);
+            border: 1px solid rgba(15,118,110,.12);
+            box-shadow: var(--shadow);
+        }
+
+        .featured-tools-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 18px;
+            margin-bottom: 24px;
+        }
+
         .featured-tool {
             background: #fff;
-            border: 1px solid rgba(107,59,111,.10);
+            border: 1px solid rgba(15,118,110,.10);
             border-radius: 30px;
             box-shadow: var(--shadow);
             padding: 24px;
             display: grid;
-            grid-template-columns: auto 1fr auto;
-            gap: 22px;
+            grid-template-columns: auto 1fr;
+            gap: 18px;
             align-items: center;
-            margin-bottom: 24px;
+            margin-bottom: 0;
+            min-height: 270px;
             overflow: hidden;
             position: relative;
         }
@@ -355,11 +438,37 @@
             content: '';
             position: absolute;
             inset: 0;
-            background: linear-gradient(135deg, rgba(107,59,111,.07), rgba(255,138,101,.08));
+            background: linear-gradient(135deg, rgba(15,118,110,.07), rgba(245,158,11,.08));
             pointer-events: none;
         }
 
         .featured-tool > * { position: relative; z-index: 1; }
+
+        .featured-tool .btn {
+            grid-column: 1 / -1;
+            width: 100%;
+        }
+
+        .featured-tool.planos-featured::after {
+            background: linear-gradient(135deg, rgba(245,158,11,.13), rgba(255,255,255,.30));
+        }
+
+        .featured-tool.planos-featured .featured-icon {
+            background: linear-gradient(135deg, var(--accent-dark), var(--accent));
+            box-shadow: 0 16px 30px rgba(180,83,9,.20);
+        }
+
+        .featured-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            margin-bottom: 8px;
+            color: var(--accent-dark);
+            font-size: .7rem;
+            font-weight: 800;
+            letter-spacing: .04em;
+            text-transform: uppercase;
+        }
 
         .featured-icon {
             width: 78px;
@@ -370,7 +479,7 @@
             color: #fff;
             font-size: 2rem;
             background: linear-gradient(135deg, var(--primary), var(--accent));
-            box-shadow: 0 16px 30px rgba(107,59,111,.22);
+            box-shadow: 0 16px 30px rgba(15,118,110,.22);
         }
 
         .featured-tool h3 {
@@ -384,13 +493,13 @@
 
         .tools-grid {
             display: grid;
-            grid-template-columns: repeat(4, minmax(0, 1fr));
+            grid-template-columns: repeat(3, minmax(0, 1fr));
             gap: 18px;
         }
 
         .tool-card {
             background: #fff;
-            border: 1px solid rgba(107,59,111,.10);
+            border: 1px solid rgba(15,118,110,.10);
             border-radius: 24px;
             padding: 22px;
             box-shadow: 0 14px 34px rgba(65,38,68,.07);
@@ -461,7 +570,7 @@
             background: #fff;
             border-radius: 28px;
             padding: 28px;
-            border: 1px solid rgba(107,59,111,.10);
+            border: 1px solid rgba(15,118,110,.10);
             box-shadow: 0 14px 34px rgba(65,38,68,.07);
         }
 
@@ -483,7 +592,7 @@
             align-items: flex-start;
             padding: 13px;
             border-radius: 18px;
-            background: #faf7fb;
+            background: #F7FBFA;
         }
 
         .step span {
@@ -512,9 +621,9 @@
             gap: 20px;
             align-items: center;
             justify-content: space-between;
-            background: linear-gradient(135deg, #fff, #fff7ed);
-            border: 1px solid rgba(255,138,101,.25);
-            box-shadow: 0 16px 42px rgba(255,138,101,.10);
+            background: linear-gradient(135deg, #fff, #FFF7E6);
+            border: 1px solid rgba(245,158,11,.25);
+            box-shadow: 0 16px 42px rgba(245,158,11,.10);
         }
 
         .support-box h2 {
@@ -533,33 +642,70 @@
             color: #8a838d;
             font-size: .84rem;
             text-align: center;
-            border-top: 1px solid rgba(107,59,111,.10);
+            border-top: 1px solid rgba(15,118,110,.10);
         }
 
-        .footer-social {
-            display: flex;
-            justify-content: center;
-            gap: 12px;
-            margin-bottom: 16px;
-        }
-
-        .footer-social a {
-            width: 42px;
-            height: 42px;
+        .footer-social-groups {
             display: grid;
-            place-items: center;
-            border-radius: 50%;
-            color: var(--primary);
-            background: #fff;
-            border: 1px solid rgba(107,59,111,.10);
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px;
+            max-width: 760px;
+            margin: 0 auto 22px;
+            text-align: left;
+        }
+
+        .social-group {
+            padding: 16px;
+            border: 1px solid var(--line);
+            border-radius: 18px;
+            background: rgba(255,255,255,.72);
+        }
+
+        .social-group-title {
+            display: block;
+            margin-bottom: 10px;
+            color: var(--primary-dark);
+            font-size: .76rem;
+            font-weight: 800;
+            letter-spacing: .04em;
+            text-transform: uppercase;
+        }
+
+        .social-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .social-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            min-height: 38px;
+            padding: 9px 12px;
+            color: var(--primary-dark);
+            background: var(--primary-soft);
+            border: 1px solid rgba(15,118,110,.14);
+            border-radius: 999px;
+            font-size: .76rem;
+            font-weight: 700;
             text-decoration: none;
+            transition: .2s ease;
+        }
+
+        .social-btn:hover {
+            transform: translateY(-2px);
+            color: white;
+            background: var(--primary);
+            border-color: var(--primary);
         }
 
         @media (max-width: 940px) {
             .hero,
             .mission { grid-template-columns: 1fr; }
             .tools-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-            .featured-tool { grid-template-columns: 1fr; text-align: left; }
+            .featured-tools-grid { grid-template-columns: 1fr; }
+            .featured-tool { grid-template-columns: auto 1fr; text-align: left; min-height: 0; }
             .featured-icon { width: 66px; height: 66px; }
             .section-head { flex-direction: column; align-items: flex-start; }
         }
@@ -569,10 +715,16 @@
             .nav-links { display: none; }
             .hero { padding-top: 30px; }
             .hero-card, .creator-panel, .mission-card, .notice-card { border-radius: 24px; padding: 24px; }
+            .tools-section { padding: 24px 16px; border-radius: 24px; }
+            .featured-tool { grid-template-columns: 1fr; }
+            .featured-tool .btn { grid-column: auto; }
             .tools-grid { grid-template-columns: 1fr; }
             .support-box { flex-direction: column; align-items: flex-start; }
             .btn { width: 100%; }
             .profile-row { align-items: flex-start; }
+            .footer-social-groups { grid-template-columns: 1fr; }
+            .social-group { text-align: center; }
+            .social-links { justify-content: center; }
         }
     </style>
 </head>
@@ -605,57 +757,76 @@
     <main>
         <section class="hero">
             <div class="hero-card">
-                <div class="kicker"><i class="fas fa-heart"></i> Projeto independente de professor para professor</div>
-                <h1>Ferramentas simples para uma rotina docente <span>mais leve.</span></h1>
+                <div class="kicker"><i class="fas fa-toolbox"></i> Ferramentas para a rotina docente</div>
+                <h1>Tudo que o professor precisa, em um só <span>lugar.</span></h1>
                 <p class="hero-text">
-                    O ProfessorMG reúne soluções práticas para professores mineiros: planejamento, planos de curso, cálculo de aulas, documentos e apoio ao uso do Diário Escolar Digital.
+                    Planos de curso do 3º trimestre, gerador de planos de aula, contador de aulas, DED+ Mobile e documentos úteis para professores da rede estadual de Minas Gerais.
                 </p>
                 <div class="hero-actions">
-                    <a href="https://aulas.professormg.com.br" class="btn btn-primary"><i class="fas fa-wand-magic-sparkles"></i> Gerar plano de aula</a>
-                    <a href="#ferramentas" class="btn btn-outline"><i class="fas fa-grid-2"></i> Ver ferramentas</a>
+                    <a href="#ferramentas" class="btn btn-primary"><i class="fas fa-grid-2"></i> Explorar ferramentas</a>
+                    <a href="https://planos.professormg.com.br" class="btn btn-outline"><i class="fas fa-book-open"></i> Planos do 3º trimestre</a>
                 </div>
             </div>
 
-            <aside class="creator-panel" aria-label="Sobre o criador do projeto">
-                <div class="profile-row">
-                    <img src="perfil.jpg" alt="Foto do professor Stenio" class="profile-img">
-                    <div>
-                        <strong>Stenio Carlos</strong>
-                        <span>Professor da rede estadual de MG</span>
-                    </div>
-                </div>
-                <h2>Tecnologia com linguagem de escola.</h2>
-                <p>Ferramentas criadas a partir da rotina real de quem preenche diário, organiza calendário, planeja aula e precisa ganhar tempo sem complicação.</p>
-                <div class="mini-list">
-                    <div><i class="fas fa-check-circle"></i> Acesso rápido, direto e pensado para celular.</div>
-                    <div><i class="fas fa-check-circle"></i> Conteúdos organizados para a realidade da SEE/MG.</div>
-                    <div><i class="fas fa-check-circle"></i> Projeto independente, colaborativo e em constante evolução.</div>
-                </div>
-                <div class="creator-social">
-                    <a href="https://tiktok.com/@steniostein7" target="_blank" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
-                    <a href="https://instagram.com/steniostein7" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-                    <a href="mailto:steniostein7@gmail.com" aria-label="E-mail"><i class="fas fa-envelope"></i></a>
+            <aside class="creator-panel tools-spotlight" aria-label="Acessos rápidos às ferramentas">
+                <span class="spotlight-label"><i class="fas fa-bolt"></i> Acesso rápido</span>
+                <h2>Comece pela ferramenta que você precisa agora.</h2>
+                <p>Os recursos principais do ProfessorMG estão a um clique.</p>
+                <div class="quick-tools">
+                    <a class="quick-tool" href="https://aulas.professormg.com.br">
+                        <i class="fas fa-wand-magic-sparkles"></i>
+                        <div><strong>Gerador de Planos de Aula</strong><span>Crie seu planejamento completo.</span></div>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a class="quick-tool" href="https://planos.professormg.com.br">
+                        <i class="fas fa-book-open"></i>
+                        <div><strong>Planos do 3º Trimestre</strong><span>Anos Iniciais, Finais e Ensino Médio.</span></div>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a class="quick-tool" href="https://calculadora.professormg.com.br">
+                        <i class="fas fa-calculator"></i>
+                        <div><strong>Contador de Aulas</strong><span>Datas, aulas previstas e relatório.</span></div>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a class="quick-tool" href="https://ded.professormg.com.br">
+                        <i class="fas fa-mobile-alt"></i>
+                        <div><strong>DED+ Mobile</strong><span>Acesso otimizado pelo celular.</span></div>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
                 </div>
             </aside>
         </section>
 
-        <section class="section" id="ferramentas">
+        <section class="section tools-section" id="ferramentas">
             <div class="section-head">
                 <div>
-                    <div class="kicker"><i class="fas fa-toolbox"></i> Central ProfessorMG</div>
-                    <h2>Escolha a ferramenta que resolve sua necessidade agora.</h2>
+                    <div class="kicker"><i class="fas fa-star"></i> Ferramentas em destaque</div>
+                    <h2>Resolva seu planejamento sem perder tempo.</h2>
+                    <p class="section-lead">Comece pelos recursos mais procurados ou escolha uma das ferramentas complementares.</p>
                 </div>
-                
             </div>
 
-            <a href="https://aulas.professormg.com.br" class="featured-tool">
-                <div class="featured-icon"><i class="fas fa-wand-magic-sparkles"></i></div>
-                <div>
-                    <h3>Gerador de Planos de Aula</h3>
-                    <p>Crie planos de aula contextualizados a partir das diretrizes curriculares e da sua proposta de atividade. Uma ajuda prática para transformar ideia em planejamento organizado.</p>
-                </div>
-                <span class="btn btn-primary"><i class="fas fa-arrow-right"></i> Acessar agora</span>
-            </a>
+            <div class="featured-tools-grid">
+                <a href="https://aulas.professormg.com.br" class="featured-tool">
+                    <div class="featured-icon"><i class="fas fa-wand-magic-sparkles"></i></div>
+                    <div>
+                        <span class="featured-badge"><i class="fas fa-bolt"></i> Planejamento inteligente</span>
+                        <h3>Gerador de Planos de Aula</h3>
+                        <p>Crie planos contextualizados com habilidades, objetivos, metodologia, atividades e avaliação.</p>
+                    </div>
+                    <span class="btn btn-primary"><i class="fas fa-arrow-right"></i> Criar plano de aula</span>
+                </a>
+
+                <a href="https://planos.professormg.com.br" class="featured-tool planos-featured">
+                    <div class="featured-icon"><i class="fas fa-book-open"></i></div>
+                    <div>
+                        <span class="featured-badge"><i class="fas fa-star"></i> Novo · 3º trimestre</span>
+                        <h3>Planos de Curso disponíveis</h3>
+                        <p>Acesse os materiais do 3º trimestre para Anos Iniciais, Anos Finais e Ensino Médio, por ano e disciplina.</p>
+                    </div>
+                    <span class="btn btn-primary"><i class="fas fa-arrow-right"></i> Ver planos do 3º trimestre</span>
+                </a>
+            </div>
 
             <div class="tools-grid">
                 <a href="https://ded.professormg.com.br" class="tool-card ded">
@@ -667,16 +838,9 @@
 
                 <a href="https://calculadora.professormg.com.br" class="tool-card calc">
                     <div class="tool-icon"><i class="fas fa-calculator"></i></div>
-                    <h3>Calculadora de Aulas</h3>
-                    <p>Conte aulas por trimestre, organize datas e gere relatório para acompanhar o planejamento com mais segurança.</p>
+                    <h3>Contador de Aulas</h3>
+                    <p>Conte aulas por trimestre, organize datas e gere relatório para acompanhar o planejamento.</p>
                     <span class="tool-link">Calcular aulas <i class="fas fa-arrow-right"></i></span>
-                </a>
-
-                <a href="https://planos.professormg.com.br" class="tool-card planos">
-                    <div class="tool-icon"><i class="fas fa-book-open"></i></div>
-                    <h3>Planos de Curso SEE/MG</h3>
-                    <p>Materiais organizados por etapa e trimestre para consulta rápida dos currículos e planejamentos.</p>
-                    <span class="tool-link">Baixar planos <i class="fas fa-arrow-right"></i></span>
                 </a>
 
                 <a href="https://documentos.professormg.com.br" class="tool-card docs">
@@ -717,21 +881,34 @@
         <section class="support-strip">
             <div class="support-box">
                 <div>
-                    <h2>Gostou do projeto?</h2>
-                    <p>Compartilhe com outros professores. Quanto mais gente usa e envia sugestões, melhor o ProfessorMG fica para a rotina da escola pública.</p>
+                    <h2>Planejamento do 3º trimestre em dia?</h2>
+                    <p>Acesse os planos de curso já disponíveis ou crie um plano de aula adaptado para sua turma.</p>
                 </div>
-                <a href="https://aulas.professormg.com.br" class="btn btn-primary"><i class="fas fa-wand-magic-sparkles"></i> Testar o gerador</a>
+                <div class="hero-actions">
+                    <a href="https://planos.professormg.com.br" class="btn btn-outline"><i class="fas fa-book-open"></i> Ver planos de curso</a>
+                    <a href="https://aulas.professormg.com.br" class="btn btn-primary"><i class="fas fa-wand-magic-sparkles"></i> Criar plano de aula</a>
+                </div>
             </div>
         </section>
     </main>
 
     <footer>
-        <div class="footer-social">
-            <a href="https://tiktok.com/@steniostein7" target="_blank" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
-            <a href="https://instagram.com/steniostein7" target="_blank" aria-label="Instagram Pessoal"><i class="fab fa-instagram"></i></a>
-            <a href="https://instagram.com/oficialprofessormg" target="_blank" aria-label="Instagram ProfessorMG"><i class="fab fa-instagram"></i></a>
-            <a href="https://wa.me/5535935052147" target="_blank" aria-label="WhatsApp Suporte"><i class="fab fa-whatsapp"></i></a>
-            <a href="mailto:steniostein7@gmail.com" aria-label="E-mail"><i class="fas fa-envelope"></i></a>
+        <div class="footer-social-groups">
+            <div class="social-group">
+                <span class="social-group-title">ProfessorMG — canais oficiais</span>
+                <div class="social-links">
+                    <a class="social-btn" href="https://instagram.com/oficialprofessormg" target="_blank" rel="noopener" aria-label="Instagram oficial do ProfessorMG"><i class="fab fa-instagram"></i> Instagram</a>
+                    <a class="social-btn" href="https://wa.me/5535935052147" target="_blank" rel="noopener" aria-label="WhatsApp do ProfessorMG"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                    <a class="social-btn" href="mailto:steniostein7@gmail.com" aria-label="E-mail do ProfessorMG"><i class="fas fa-envelope"></i> E-mail</a>
+                </div>
+            </div>
+            <div class="social-group">
+                <span class="social-group-title">Perfis pessoais</span>
+                <div class="social-links">
+                    <a class="social-btn" href="https://tiktok.com/@steniostein7" target="_blank" rel="noopener" aria-label="TikTok pessoal"><i class="fab fa-tiktok"></i> TikTok</a>
+                    <a class="social-btn" href="https://instagram.com/steniostein7" target="_blank" rel="noopener" aria-label="Instagram pessoal"><i class="fab fa-instagram"></i> Instagram</a>
+                </div>
+            </div>
         </div>
         <p>&copy; 2026 ProfessorMG | Techbox Academy</p>
         <p>Desenvolvido com <i class="fas fa-heart" style="color: var(--accent);"></i> para a educação mineira.</p>
